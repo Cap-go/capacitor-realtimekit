@@ -19,3 +19,9 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# Capacitor 9 apps build release with R8 (minifyEnabled true). The RealtimeKit SDK references Cronet, SLF4J bindings
+# and java.lang.management as optional, unshipped classes.
+-dontwarn org.chromium.net.**
+-dontwarn org.slf4j.impl.**
+-dontwarn java.lang.management.**
