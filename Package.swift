@@ -3,14 +3,14 @@ import PackageDescription
 
 let package = Package(
     name: "CapgoCapacitorRealtimekit",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "CapgoCapacitorRealtimekit",
             targets: ["CapacitorRealtimekitPlugin"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor-swift-pm.git", from: "8.0.0"),
+        .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.0.0"),
         .package(url: "https://github.com/dyte-in/RealtimeKitCoreiOS.git", from: "1.6.1"),
         .package(url: "https://github.com/cloudflare/realtimekit-ios-ui.git", from: "0.5.7")
     ],
@@ -18,8 +18,7 @@ let package = Package(
         .target(
             name: "CapacitorRealtimekitPlugin",
             dependencies: [
-                .product(name: "Capacitor", package: "capacitor-swift-pm"),
-                .product(name: "Cordova", package: "capacitor-swift-pm"),
+                .product(name: "Capacitor", package: "capacitor"),
                 .product(name: "RealtimeKit", package: "RealtimeKitCoreiOS"),
                 .product(name: "RealtimeKitUI", package: "realtimekit-ios-ui")
             ],
