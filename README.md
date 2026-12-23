@@ -1,6 +1,8 @@
-# capacitor-realtimekit
+# Capacitor RealtimeKit Plugin
 
-Add video meetings to your Capacitor app with Cloudflare RealtimeKit and its built-in meeting UI on iOS and Android.
+<a id="capacitor-realtimekit"></a>
+
+Add video meetings to your Capacitor app with Cloudflare RealtimeKit and its built-in meeting UI on iOS and Android. `@capgo/capacitor-realtimekit` is a Capacitor plugin for iOS and Android, usable in Ionic and plain Capacitor apps.
 
 <a href="https://capgo.app/?ref=plugin_realtimekit"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-realtimekit" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -13,7 +15,7 @@ Add video meetings to your Capacitor app with Cloudflare RealtimeKit and its bui
 > 🤖 **Building with an AI coding agent?** Install [Capgo skills](https://capgo.app/skills/?ref=plugin_realtimekit) so Claude Code, Codex, Cursor, Copilot, or Gemini CLI know how to install and use `@capgo/capacitor-realtimekit` in your Capacitor app: `npx skills add Cap-go/capgo-skills`. Then ask your agent: *"Add @capgo/capacitor-realtimekit to my Capacitor app and wire it up."* [Agent setup guides](https://capgo.app/agents/?ref=plugin_realtimekit) · [Hosted MCP](https://capgo.app/docs/ai/mcp/?ref=plugin_realtimekit)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Cap-go/capacitor-realtimekit/main/assets/github-social-preview.png" alt="@capgo/capacitor-realtimekit for Capacitor apps" width="300" />
+  <img src="https://raw.githubusercontent.com/Cap-go/capacitor-realtimekit/main/assets/github-social-preview.png" alt="Capacitor RealtimeKit plugin: Cloudflare video meetings with built-in UI on iOS and Android" width="300" />
 </p>
 
 ## Built and maintained with AI
@@ -30,17 +32,19 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Key features
 
-- **Setup**: `initialize()` prepares the SDK.
-- **Built-in UI**: `startMeeting()` opens a full meeting screen from an auth token.
-- **Media options**: start with audio and video on or off.
-- **Native SDKs**: Cloudflare RealtimeKit and RealtimeKit UI on both platforms.
-- **Platforms**: iOS and Android. Not available on web.
+- **Capacitor RealtimeKit bridge**: `initialize()` prepares the Cloudflare RealtimeKit SDK on native iOS and Android.
+- **Built-in meeting UI**: `startMeeting()` launches the RealtimeKit UI for Cloudflare Calls from an auth token.
+- **Capacitor video meeting plugin**: join with `enableAudio` and `enableVideo` on or off (defaults true).
+- **Ionic and Capacitor apps**: same JavaScript API in Ionic and plain Capacitor projects.
+- **Native SDKs**: Cloudflare RealtimeKit and RealtimeKit UI on iOS and Android (not web).
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/realtimekit/
+Read the full [Capacitor RealtimeKit plugin documentation](https://capgo.app/docs/plugins/realtimekit/) on the Capgo docs.
 
-## Compatibility
+<a id="compatibility"></a>
+
+## Capacitor version compatibility
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
@@ -65,7 +69,9 @@ Capacitor 9 needs Node.js 24+, iOS 16+ (Xcode 27) and Android minSdk 26 / compil
 
 No plugin API was removed: the JavaScript API of v9 is the same as v8.
 
-## Install
+<a id="install"></a>
+
+## Install the Capacitor RealtimeKit plugin
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
 
@@ -153,11 +159,13 @@ Add the following permissions to your app's `AndroidManifest.xml` file:
 
 ### Related & complementary Capgo plugins
 
-- [`@capgo/capacitor-twilio-video`](https://github.com/Cap-go/capacitor-twilio-video) ([docs](https://capgo.app/docs/plugins/twilio-video/)) — Cloudflare Calls / RealtimeKit built-in meeting UI. Alternative full-SDK calling backend to Twilio.
+- [`@capgo/capacitor-twilio-video`](https://github.com/Cap-go/capacitor-twilio-video) ([docs](https://capgo.app/docs/plugins/twilio-video/)): Twilio Video SDK for Capacitor. Alternative calling backend to Cloudflare RealtimeKit.
 
 <!-- capgo-related-plugins:end -->
 
-## API
+<a id="api"></a>
+
+## Capacitor RealtimeKit plugin API
 
 <docgen-index>
 
